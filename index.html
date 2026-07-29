@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H&amp;S Güzellik &amp; Ayak Sağlık Merkezi | Taşkınköy, Lefkoşa</title>
+<meta name="description" content="Lefkoşa Taşkınköy'de cilt bakımı, çatlak ve selülit tedavisi, bölgesel zayıflama, kaş & kirpik laminasyonu ve ayak sağlığı. GENOSYS ve THERADERM uygulamaları. Randevu için yazın.">
+<meta name="keywords" content="Lefkoşa güzellik merkezi, Taşkınköy cilt bakımı, Kıbrıs ayak sağlığı, çatlak tedavisi Lefkoşa, selülit tedavisi Kıbrıs, BB Glow Lefkoşa, kaş laminasyon Lefkoşa, KKTC güzellik">
+<link rel="canonical" href="https://gracoins.github.io/hs-guzellik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="H&amp;S Güzellik &amp; Ayak Sağlık Merkezi | Taşkınköy, Lefkoşa">
+<meta property="og:description" content="Cilt bakımı, çatlak ve selülit tedavisi, bölgesel zayıflama, kaş & kirpik laminasyonu ve ayak sağlığı — tek adreste.">
+<meta property="og:url" content="https://gracoins.github.io/hs-guzellik/">
+<meta property="og:image" content="https://gracoins.github.io/hs-guzellik/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2e2a26; --ink2:#443c35;
+  --taupe:#a8846a; --taupe-dk:#87664f;
+  --cream:#f8f4ef; --cream2:#efe6dc; --sand:#e3d5c7;
+  --blush:#e08fa3; --blush-lt:#f6dde3;
+  --muted:#8b8178; --line:#e8dccf;
+  --d:'Prata',Georgia,serif; --b:'Outfit',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--b);font-weight:300;color:var(--ink);background:var(--cream);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.w{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--taupe);font-weight:500;display:block;margin-bottom:14px}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:.01em;line-height:1.22}
+.stitle{font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:16px}
+.slead{color:var(--muted);max-width:56ch;font-size:1.02rem}
+.center{text-align:center}.center .slead{margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- nav ---------- */
+nav{position:fixed;inset:0 0 auto;z-index:60;background:rgba(248,244,239,0);backdrop-filter:blur(0);transition:.35s;padding:20px 0}
+nav.sticky{background:rgba(248,244,239,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:12px 0}
+.nrow{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:var(--d);font-size:1.28rem;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--blush);font-weight:400}
+.nlinks{display:flex;gap:28px}
+.nlinks a{text-decoration:none;font-size:.9rem;color:var(--ink2);position:relative;padding:3px 0}
+.nlinks a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--taupe);transition:.3s}
+.nlinks a:hover::after{width:100%}
+.nbtn{background:var(--ink);color:var(--cream);padding:11px 24px;border-radius:100px;text-decoration:none;font-size:.85rem;letter-spacing:.06em;transition:.3s;white-space:nowrap}
+.nbtn:hover{background:var(--taupe)}
+@media(max-width:900px){.nlinks{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:150px 0 clamp(60px,8vw,96px);background:linear-gradient(160deg,var(--cream) 0%,var(--cream2) 62%,var(--sand) 100%);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-14%;right:-10%;width:52vw;height:52vw;max-width:640px;max-height:640px;border-radius:50%;background:radial-gradient(circle,rgba(224,143,163,.20),transparent 68%)}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,76px);align-items:center;position:relative}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);margin:6px 0 22px}
+.hero h1 em{font-style:italic;color:var(--taupe)}
+.hlead{font-size:1.09rem;color:var(--ink2);max-width:48ch;margin-bottom:16px}
+.hplace{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:.94rem;margin-bottom:30px}
+.hcta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:15px 34px;border-radius:100px;text-decoration:none;font-size:.92rem;letter-spacing:.04em;transition:.3s;display:inline-block;border:1px solid transparent;cursor:pointer;font-family:var(--b)}
+.btn-p{background:var(--ink);color:var(--cream)}
+.btn-p:hover{background:var(--taupe);transform:translateY(-2px)}
+.btn-s{border-color:var(--ink);color:var(--ink)}
+.btn-s:hover{background:var(--ink);color:var(--cream)}
+.hphoto{position:relative;border-radius:200px 200px 18px 18px;overflow:hidden;aspect-ratio:3/3.4;box-shadow:0 30px 70px rgba(46,42,38,.18)}
+.hphoto img{width:100%;height:100%;object-fit:cover}
+.hbadge{position:absolute;left:-22px;bottom:34px;background:var(--cream);padding:16px 22px;border-radius:14px;box-shadow:0 16px 40px rgba(46,42,38,.16);display:flex;align-items:center;gap:12px}
+.hbadge svg{flex:none}
+.hbadge b{font-family:var(--d);font-size:1.16rem;display:block;line-height:1.2}
+.hbadge span{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:880px){.hgrid{grid-template-columns:1fr}.hphoto{max-width:420px;margin-inline:auto;border-radius:150px 150px 16px 16px}.hbadge{left:8px}}
+
+/* ---------- trust ---------- */
+.trust{background:var(--ink);color:var(--cream);padding:34px 0}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.tgrid b{font-family:var(--d);font-size:1.6rem;color:var(--blush);display:block;line-height:1.25}
+.tgrid span{font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;opacity:.72}
+@media(max-width:760px){.tgrid{grid-template-columns:repeat(2,1fr);gap:26px}}
+
+/* ---------- hakkimizda ---------- */
+.about{background:var(--cream)}
+.agrid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(34px,5vw,72px);align-items:center}
+.aphoto{border-radius:16px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 24px 56px rgba(46,42,38,.14)}
+.aphoto img{width:100%;height:100%;object-fit:cover}
+.about p{color:var(--ink2);margin-bottom:16px}
+.brands{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.brands span{border:1px solid var(--line);background:#fff;padding:9px 18px;border-radius:100px;font-size:.82rem;letter-spacing:.08em;color:var(--taupe-dk)}
+@media(max-width:880px){.agrid{grid-template-columns:1fr}.aphoto{max-width:400px;margin-inline:auto}}
+
+/* ---------- sonuclar ---------- */
+.results{background:linear-gradient(180deg,var(--cream2),var(--cream))}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:26px;margin-top:52px}
+.rcard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 14px 38px rgba(46,42,38,.09);transition:.4s}
+.rcard:hover{transform:translateY(-6px);box-shadow:0 26px 58px rgba(46,42,38,.15)}
+.rcard .ph{aspect-ratio:1/1.18;overflow:hidden;background:var(--sand)}
+.rcard .ph img{width:100%;height:100%;object-fit:cover}
+.rcard .cap{padding:20px 22px 24px}
+.rcard h3{font-size:1.16rem;margin-bottom:6px}
+.rcard p{font-size:.9rem;color:var(--muted);line-height:1.6}
+.rnote{margin-top:34px;text-align:center;font-size:.84rem;color:var(--muted);max-width:66ch;margin-inline:auto}
+
+/* ---------- hizmetler ---------- */
+.serv{background:var(--cream)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:22px;margin-top:52px}
+.scard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px 28px;transition:.35s}
+.scard:hover{border-color:var(--taupe);transform:translateY(-4px);box-shadow:0 20px 44px rgba(46,42,38,.10)}
+.snum{font-family:var(--d);font-size:.9rem;color:var(--blush);letter-spacing:.1em;display:block;margin-bottom:12px}
+.scard h3{font-size:1.2rem;margin-bottom:10px}
+.scard p{font-size:.92rem;color:var(--muted);line-height:1.68}
+.scard ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+.scard li{font-size:.78rem;background:var(--cream2);color:var(--taupe-dk);padding:5px 12px;border-radius:100px}
+
+/* ---------- ayak ---------- */
+.foot{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.foot::after{content:"";position:absolute;left:-8%;bottom:-30%;width:44vw;height:44vw;max-width:520px;max-height:520px;border-radius:50%;background:radial-gradient(circle,rgba(224,143,163,.14),transparent 70%)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,68px);align-items:center;position:relative}
+.foot .eyebrow{color:var(--blush)}
+.foot h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:18px}
+.foot p{opacity:.84;margin-bottom:16px}
+.flist{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.flist li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;opacity:.9}
+.flist svg{flex:none;margin-top:5px}
+.fbox{background:rgba(248,244,239,.07);border:1px solid rgba(248,244,239,.16);border-radius:16px;padding:34px 32px}
+.fbox h3{font-size:1.3rem;margin-bottom:14px;color:var(--blush)}
+.fbox p{font-size:.94rem;margin-bottom:0}
+@media(max-width:880px){.fgrid{grid-template-columns:1fr}}
+
+/* ---------- randevu ---------- */
+.book{background:linear-gradient(165deg,var(--cream2),var(--sand))}
+.bwrap{background:var(--cream);border-radius:20px;padding:clamp(30px,4.6vw,58px);box-shadow:0 26px 62px rgba(46,42,38,.13);max-width:880px;margin:46px auto 0}
+.step{margin-bottom:30px}
+.slab{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:14px;display:block;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);background:#fff;padding:10px 18px;border-radius:100px;font-size:.87rem;cursor:pointer;transition:.25s;user-select:none;font-family:var(--b);color:var(--ink2)}
+.chip:hover{border-color:var(--taupe)}
+.chip.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label{font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+.field input,.field textarea{border:1px solid var(--line);background:#fff;border-radius:10px;padding:13px 15px;font-family:var(--b);font-size:.95rem;color:var(--ink);font-weight:300}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--taupe)}
+.field textarea{resize:vertical;min-height:88px}
+.bsend{width:100%;margin-top:26px;padding:17px;font-size:.98rem;border:none}
+.bnote{text-align:center;font-size:.82rem;color:var(--muted);margin-top:16px}
+@media(max-width:680px){.frow{grid-template-columns:1fr}}
+
+/* ---------- iletisim ---------- */
+.contact{background:var(--cream)}
+.cgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,4vw,58px);align-items:stretch;margin-top:48px}
+.cinfo{display:grid;gap:26px;align-content:start}
+.citem{display:flex;gap:16px;align-items:flex-start}
+.cicon{width:42px;height:42px;border-radius:50%;background:var(--cream2);display:grid;place-items:center;flex:none}
+.citem b{font-family:var(--d);font-size:1.02rem;display:block;margin-bottom:3px;font-weight:400}
+.citem p,.citem a{font-size:.93rem;color:var(--muted);text-decoration:none;line-height:1.6}
+.citem a:hover{color:var(--taupe)}
+.map{border-radius:16px;overflow:hidden;min-height:340px;box-shadow:0 18px 44px rgba(46,42,38,.12)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+@media(max-width:880px){.cgrid{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:var(--cream);padding:56px 0 30px}
+.frow2{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:center}
+.fbrand{font-family:var(--d);font-size:1.4rem}
+.fbrand b{color:var(--blush);font-weight:400}
+.fsoc{display:flex;gap:14px}
+.fsoc a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(248,244,239,.24);display:grid;place-items:center;transition:.3s}
+.fsoc a:hover{background:var(--blush);border-color:var(--blush)}
+.fbot{margin-top:34px;padding-top:22px;border-top:1px solid rgba(248,244,239,.14);font-size:.8rem;opacity:.6;text-align:center}
+
+/* ---------- fab ---------- */
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--blush);display:grid;place-items:center;box-shadow:0 12px 30px rgba(224,143,163,.5);transition:.3s}
+.fab:hover{transform:scale(1.08)}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="w nrow">
+  <a href="#" class="brand">H<b>&amp;</b>S <span style="font-size:.72rem;letter-spacing:.16em;color:var(--muted)">GÜZELLİK</span></a>
+  <div class="nlinks">
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#sonuclar">Sonuçlar</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#ayak">Ayak Sağlığı</a>
+    <a href="#iletisim">İletişim</a>
+  </div>
+  <a href="#randevu" class="nbtn">Randevu Al</a>
+</div></nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero"><div class="w hgrid">
+  <div>
+    <span class="eyebrow">Taşkınköy · Lefkoşa · KKTC</span>
+    <h1>Cildinize ve <em>kendinize</em> iyi bakılan yer.</h1>
+    <p class="hlead">Cilt bakımından çatlak ve selülit tedavisine, kaş &amp; kirpik laminasyonundan ayak sağlığına — bir merkezde, işini bilen ellerde.</p>
+    <div class="hplace">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a8846a" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Kemal Aksay Caddesi No:35, Daire 1 · Taşkınköy, Lefkoşa
+    </div>
+    <div class="hcta">
+      <a href="#randevu" class="btn btn-p">Randevu Al</a>
+      <a href="#sonuclar" class="btn btn-s">Sonuçları Gör</a>
+    </div>
+  </div>
+  <div class="hphoto">
+    <img src="img/laminasyon.png" alt="H&amp;S Güzellik — kaş ve kirpik laminasyonu uygulaması">
+    <div class="hbadge">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="#e08fa3"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7-6.3-4.5L5.7 20l2.3-7-6-4.4h7.6z"/></svg>
+      <div><b>11.400</b><span>Instagram takipçisi</span></div>
+    </div>
+  </div>
+</div></header>
+
+<div class="trust"><div class="w tgrid">
+  <div><b>11.400</b><span>Takipçi</span></div>
+  <div><b>1.568</b><span>Paylaşım</span></div>
+  <div><b>Onaylı</b><span>Instagram hesabı</span></div>
+  <div><b>Taşkınköy</b><span>Lefkoşa</span></div>
+</div></div>
+
+<!-- ============ HAKKIMIZDA ============ -->
+<section class="about" id="hakkimizda"><div class="w agrid">
+  <div class="aphoto rv"><img src="img/bbglow.png" alt="H&amp;S Güzellik — BB Glow cilt uygulaması öncesi ve sonrası"></div>
+  <div class="rv">
+    <span class="eyebrow">Hakkımızda</span>
+    <h2 class="stitle">İşimiz sonuç almak.</h2>
+    <p>H&amp;S Güzellik &amp; Ayak Sağlık Merkezi, Lefkoşa Taşkınköy'de hizmet veriyor. Bizi diğerlerinden ayıran şey basit: her uygulamanın öncesini ve sonrasını gösteriyoruz. Çatlak, selülit, leke, cilt yenileme — hepsinde ortaya çıkan farkı paylaşmaktan çekinmiyoruz, çünkü işimize güveniyoruz.</p>
+    <p>Cilt uygulamalarımızda <b>GENOSYS</b> ve <b>THERADERM</b> profesyonel ürün sistemlerini kullanıyoruz. Kaş ve kirpik laminasyonunda <b>My Lamination</b> eğitimli uygulama yapıyoruz. Her seansın öncesinde cildinizi ve beklentinizi birlikte değerlendiriyor, size neyin uygun olduğunu açıkça söylüyoruz.</p>
+    <div class="brands">
+      <span>GENOSYS</span><span>THERADERM</span><span>My Lamination</span><span>Ayak Sağlığı Birimi</span>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ SONUCLAR ============ -->
+<section class="results" id="sonuclar"><div class="w">
+  <div class="center rv">
+    <span class="eyebrow">Öncesi &amp; Sonrası</span>
+    <h2 class="stitle">Anlatmak yerine gösteriyoruz</h2>
+    <p class="slead">Aşağıdaki kareler kendi müşterilerimize ait, kendi merkezimizde yapılan uygulamalardan.</p>
+  </div>
+  <div class="rgrid">
+    <div class="rcard rv">
+      <div class="ph"><img src="img/catlak.png" alt="Çatlak tedavisi öncesi ve sonrası"></div>
+      <div class="cap"><h3>Çatlak Tedavisi</h3><p>Doğum ve kilo değişimi sonrası oluşan çatlaklarda görünürlüğün azaltılmasına yönelik seanslar.</p></div>
+    </div>
+    <div class="rcard rv">
+      <div class="ph"><img src="img/selulit.png" alt="Selülit tedavisi öncesi ve sonrası"></div>
+      <div class="cap"><h3>Selülit &amp; Bölgesel Zayıflama</h3><p>Basen, bacak ve karın bölgesinde selülit görünümü ve bölgesel incelme çalışmaları.</p></div>
+    </div>
+    <div class="rcard rv">
+      <div class="ph"><img src="img/kol.png" alt="Kol deri toparlama öncesi ve sonrası"></div>
+      <div class="cap"><h3>Kol Deri Toparlama</h3><p>Kol iç kısmındaki gevşemiş cilt görünümüne yönelik sıkılaştırma uygulamaları.</p></div>
+    </div>
+    <div class="rcard rv">
+      <div class="ph"><img src="img/bbglow.png" alt="BB Glow uygulaması öncesi ve sonrası"></div>
+      <div class="cap"><h3>BB Glow &amp; Cilt Yenileme</h3><p>Ton eşitsizliği, kızarıklık ve mat görünüm için cilt yenileme ve aydınlatma uygulamaları.</p></div>
+    </div>
+  </div>
+  <p class="rnote">Fotoğraflar gerçek uygulamalara aittir. Sonuçlar kişiden kişiye değişir; seans sayısı ve beklenti ilk görüşmede birlikte belirlenir.</p>
+</div></section>
+
+<!-- ============ HIZMETLER ============ -->
+<section class="serv" id="hizmetler"><div class="w">
+  <div class="center rv">
+    <span class="eyebrow">Hizmetlerimiz</span>
+    <h2 class="stitle">Neler yapıyoruz</h2>
+    <p class="slead">Her uygulama, öncesinde ihtiyacınız konuşularak planlanır.</p>
+  </div>
+  <div class="sgrid">
+    <div class="scard rv">
+      <span class="snum">01</span><h3>Cilt Bakımı</h3>
+      <p>GENOSYS ve THERADERM sistemleriyle cilt tipinize göre planlanan profesyonel bakım uygulamaları.</p>
+      <ul><li>Medikal cilt bakımı</li><li>Cilt yenileme</li><li>Leke tedavisi</li></ul>
+    </div>
+    <div class="scard rv">
+      <span class="snum">02</span><h3>BB Glow &amp; Kolajen İp</h3>
+      <p>Ton eşitleme, aydınlatma ve cilt sıkılığına yönelik uygulamalar.</p>
+      <ul><li>BB Glow</li><li>Kolajen ip</li><li>Cold Pen</li></ul>
+    </div>
+    <div class="scard rv">
+      <span class="snum">03</span><h3>Çatlak Tedavisi</h3>
+      <p>Karın, basen ve göğüs bölgesindeki çatlakların görünümünü azaltmaya yönelik seans planı.</p>
+      <ul><li>Doğum sonrası</li><li>Kilo değişimi</li></ul>
+    </div>
+    <div class="scard rv">
+      <span class="snum">04</span><h3>Bölgesel Zayıflama &amp; Selülit</h3>
+      <p>Bölgesel incelme ve selülit görünümüne yönelik vücut uygulamaları.</p>
+      <ul><li>Bölgesel incelme</li><li>Selülit</li><li>Deri toparlama</li></ul>
+    </div>
+    <div class="scard rv">
+      <span class="snum">05</span><h3>Kaş &amp; Kirpik</h3>
+      <p>My Lamination eğitimli uygulama ile kaş ve kirpik laminasyonu.</p>
+      <ul><li>Kaş laminasyon</li><li>Kirpik lifting</li></ul>
+    </div>
+    <div class="scard rv">
+      <span class="snum">06</span><h3>Ayak Sağlığı</h3>
+      <p>Merkezimizin ayrı birimi — ayak ve tırnak sağlığına yönelik bakım ve uygulamalar.</p>
+      <ul><li>Ayak bakımı</li><li>Tırnak sağlığı</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ AYAK SAGLIGI ============ -->
+<section class="foot" id="ayak"><div class="w fgrid">
+  <div class="rv">
+    <span class="eyebrow">Ayrı bir birim</span>
+    <h2>Kıbrıs'ta ayak sağlığı, güzellik merkezinin içinde.</h2>
+    <p>Adımızda sadece "güzellik" yazmıyor. H&amp;S, aynı çatı altında bir <b>ayak sağlık birimi</b> de barındırıyor — Lefkoşa'da bunu sunan çok az yer var.</p>
+    <ul class="flist">
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e08fa3" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> Batık tırnak, nasır ve topuk çatlağı gibi günlük şikâyetler</li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e08fa3" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> Ayak ve tırnak bakımının hijyen kurallarına uygun yapılması</li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e08fa3" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> Şikâyetiniz önce dinlenir, uygulama sonra planlanır</li>
+    </ul>
+    <a href="#randevu" class="btn btn-p" style="background:var(--blush);color:var(--ink)">Ayak sağlığı için randevu</a>
+  </div>
+  <div class="fbox rv">
+    <h3>Neden ayrı bir bölüm?</h3>
+    <p>Çünkü ayak sağlığı bir güzellik hizmeti değil, bir bakım ihtiyacı. Pedikürle karıştırılmasını istemiyoruz. Ayağınızda süregelen bir şikâyet varsa, önce onu konuşuyoruz — ne yapılacağına ondan sonra karar veriyoruz.</p>
+  </div>
+</div></section>
+
+<!-- ============ RANDEVU ============ -->
+<section class="book" id="randevu"><div class="w">
+  <div class="center rv">
+    <span class="eyebrow">Randevu</span>
+    <h2 class="stitle">Randevunuzu oluşturun</h2>
+    <p class="slead">Formu doldurun; mesajınız hazır hâlde bize iletilsin. Onayı biz dönüyoruz.</p>
+  </div>
+  <div class="bwrap rv">
+    <div class="step">
+      <span class="slab">1 · Hangi hizmet?</span>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="step">
+      <span class="slab">2 · Ne zaman?</span>
+      <div class="frow">
+        <div class="field"><label for="d">Tarih</label><input type="date" id="d"></div>
+        <div class="field"><label for="t">Saat tercihi</label><input type="time" id="t"></div>
+      </div>
+    </div>
+    <div class="step">
+      <span class="slab">3 · Sizi nasıl arayalım?</span>
+      <div class="frow">
+        <div class="field"><label for="n">Ad Soyad</label><input type="text" id="n" placeholder="Adınız"></div>
+        <div class="field"><label for="p">Telefon</label><input type="tel" id="p" placeholder="05xx xxx xx xx"></div>
+      </div>
+      <div class="field" style="margin-top:16px"><label for="m">Eklemek istediğiniz bir şey</label><textarea id="m" placeholder="Cildinizle ilgili bir şikâyetiniz veya sorunuz varsa yazabilirsiniz."></textarea></div>
+    </div>
+    <button class="btn btn-p bsend" onclick="gonder()">Randevu Talebini Gönder</button>
+    <p class="bnote" id="bnote">Form, mesajınızı hazırlar — göndermeden önce görüp onaylarsınız.</p>
+  </div>
+</div></section>
+
+<!-- ============ ILETISIM ============ -->
+<section class="contact" id="iletisim"><div class="w">
+  <div class="center rv">
+    <span class="eyebrow">İletişim</span>
+    <h2 class="stitle">Bize ulaşın</h2>
+  </div>
+  <div class="cgrid">
+    <div class="cinfo rv">
+      <div class="citem">
+        <div class="cicon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8846a" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><b>Adres</b><p>Kemal Aksay Caddesi No:35, Daire 1<br>Taşkınköy, Lefkoşa · KKTC</p></div>
+      </div>
+      <div class="citem">
+        <div class="cicon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8846a" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="#a8846a" stroke="none"/></svg></div>
+        <div><b>Instagram</b><a href="https://instagram.com/hsguzellikkk" target="_blank" rel="noopener">@hsguzellikkk</a></div>
+      </div>
+      <div class="citem">
+        <div class="cicon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8846a" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><b>Çalışma Saatleri</b><p>Randevu ile hizmet veriyoruz.<br>Güncel saatler için bize yazın.</p></div>
+      </div>
+    </div>
+    <div class="map rv">
+      <iframe src="https://www.google.com/maps?q=Kemal%20Aksay%20Caddesi%2035%2C%20Ta%C5%9Fk%C4%B1nk%C3%B6y%2C%20Lefko%C5%9Fa&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="H&amp;S Güzellik konum"></iframe>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <div class="frow2">
+    <div>
+      <div class="fbrand">H<b>&amp;</b>S Güzellik &amp; Ayak Sağlık Merkezi</div>
+      <p style="opacity:.62;font-size:.88rem;margin-top:7px">Kemal Aksay Caddesi No:35 D:1 · Taşkınköy, Lefkoşa</p>
+    </div>
+    <div class="fsoc">
+      <a href="https://instagram.com/hsguzellikkk" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f8f4ef" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="#f8f4ef" stroke="none"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="fbot">© <span id="yil"></span> H&amp;S Güzellik &amp; Ayak Sağlık Merkezi · Tüm hakları saklıdır.</div>
+</div></footer>
+
+<a class="fab" id="fab" href="https://instagram.com/hsguzellikkk" target="_blank" rel="noopener" aria-label="Instagram'dan yazın">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2e2a26" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.3" fill="#2e2a26" stroke="none"/></svg>
+</a>
+
+<script>
+/* ===== MUSTERI TEYIDI BEKLIYOR =====
+   WA_NUMBER bos: H&S'in yayinlanmis bir telefon numarasi yok.
+   Numara ogrenildiginde asagiya ulke kodlu yazilacak, orn: "905338001122".
+   Bos oldugu surece form Instagram DM'e yonlendirir.                        */
+const WA_NUMBER = "";
+const IG = "hsguzellikkk";
+
+const HIZMETLER = ["Cilt Bakımı","Leke Tedavisi","Cilt Yenileme","BB Glow","Kolajen İp",
+  "Cold Pen","Çatlak Tedavisi","Bölgesel Zayıflama","Selülit","Kol Deri Toparlama",
+  "Kaş Laminasyon","Kirpik Lifting","Ayak Sağlığı","Emin değilim, danışmak istiyorum"];
+
+const secili = new Set();
+const chips = document.getElementById("chips");
+HIZMETLER.forEach(h=>{
+  const b=document.createElement("button");
+  b.className="chip"; b.type="button"; b.textContent=h;
+  b.onclick=()=>{ b.classList.toggle("on");
+    b.classList.contains("on") ? secili.add(h) : secili.delete(h); };
+  chips.appendChild(b);
+});
+
+const d=document.getElementById("d");
+d.min = new Date().toISOString().split("T")[0];
+
+function gonder(){
+  const ad=document.getElementById("n").value.trim();
+  const tel=document.getElementById("p").value.trim();
+  const not=document.getElementById("m").value.trim();
+  const tar=d.value, saat=document.getElementById("t").value;
+  const note=document.getElementById("bnote");
+
+  if(!secili.size){ note.textContent="Lütfen en az bir hizmet seçin."; note.style.color="#c0566b"; return; }
+  if(!ad){ note.textContent="Lütfen adınızı yazın."; note.style.color="#c0566b"; return; }
+
+  let msg = "Merhaba, randevu almak istiyorum.\n\n";
+  msg += "Hizmet: " + [...secili].join(", ") + "\n";
+  if(tar)  msg += "Tarih: " + tar.split("-").reverse().join(".") + "\n";
+  if(saat) msg += "Saat: " + saat + "\n";
+  msg += "Ad Soyad: " + ad + "\n";
+  if(tel) msg += "Telefon: " + tel + "\n";
+  if(not) msg += "\nNot: " + not;
+
+  note.style.color="";
+  if(WA_NUMBER){
+    window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+    note.textContent="WhatsApp açıldı — mesajınızı görüp gönderebilirsiniz.";
+  }else{
+    navigator.clipboard?.writeText(msg);
+    window.open("https://ig.me/m/"+IG,"_blank");
+    note.textContent="Mesajınız kopyalandı ve Instagram açıldı — yapıştırıp gönderebilirsiniz.";
+  }
+}
+
+document.getElementById("yil").textContent = new Date().getFullYear();
+addEventListener("scroll",()=>document.getElementById("nav").classList.toggle("sticky",scrollY>40));
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".rv").forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
